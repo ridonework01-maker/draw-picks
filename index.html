@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draw Picks</title>
+<style>
+:root{--bg:#f6f7f2;--ink:#14213d;--mute:#5d6678;--line:#d9dccf;--card:#fff;--draw:#c98a00;--ok:#1b7f4b;--bad:#b3362f}
+@media(prefers-color-scheme:dark){:root{--bg:#10161f;--ink:#eef0ea;--mute:#98a2b3;--line:#273142;--card:#18202c;--draw:#f0b429;--ok:#4cc38a;--bad:#ef7b73}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding:16px;max-width:680px;margin:auto}
+h1{font-size:1.4rem;margin:8px 0 2px}.sub{color:var(--mute);font-size:.9rem;margin:0 0 14px}
+.rec{display:flex;gap:18px;padding:12px 0;border-block:1px solid var(--line);margin-bottom:14px;font-size:.9rem;color:var(--mute);flex-wrap:wrap}
+.rec b{display:block;color:var(--ink);font-size:1.15rem}
+.g{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.lg{font-size:.78rem;color:var(--mute)}.tm{font-weight:600}
+.pct{grid-row:1/4;grid-column:2;font-size:2.3rem;font-weight:800;color:var(--draw);line-height:1;text-align:right}
+.pct small{display:block;font-size:.7rem;font-weight:500;color:var(--mute)}
+.bar{grid-column:1/3;display:flex;height:6px;border-radius:3px;overflow:hidden;margin-top:8px;background:var(--line)}
+.bar i:nth-child(1){background:var(--ink)}.bar i:nth-child(2){background:var(--draw)}.bar i:nth-child(3){background:var(--mute)}
+.key{grid-column:1/3;font-size:.72rem;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+.w{color:var(--ok)}.l{color:var(--bad)}h2{font-size:1.05rem;margin:26px 0 8px}
+</style></head><body>
+<h1>Today's best draw picks</h1><p class="sub" id="sub">Loading…</p>
+<div class="rec" id="rec"></div><div id="list"></div>
+<h2>Past picks</h2><table id="hist"></table>
+<p class="sub">Percentages come from each team’s goals and draw record this season. Draws are rare, so even the best pick is far from certain. Bet only what you can afford to lose.</p>
+<script>
+const $=id=>document.getElementById(id);
+Promise.all([fetch('picks.json').then(r=>r.json()),fetch('history.json').then(r=>r.json())]).then(([p,h])=>{
+  $('sub').textContent=p.picks.length?`${p.date} · ${p.scanned} games scanned`:'No picks yet. Run the workflow once.';
+  $('list').innerHTML=p.picks.map(g=>{
+    const t=new Date(g.kickoff).toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'});
+    return `<div class="g"><div class="lg">${g.country} · ${g.league} · ${t}</div>
+    <div class="tm">${g.home} vs ${g.away}</div><div class="key">Fair draw odds ${g.draw_odds}</div>
+    <div class="pct">${g.draw_pct}%<small>draw</small></div>
+    <div class="bar"><i style="width:${g.home_pct}%"></i><i style="width:${g.draw_pct}%"></i><i style="width:${g.away_pct}%"></i></div>
+    <div class="key">Home ${g.home_pct}% · Draw ${g.draw_pct}% · Away ${g.away_pct}%</div></div>`}).join('');
+  const done=h.filter(x=>x.result), hit=done.filter(x=>x.result==='draw').length;
+  const avg=done.length?(done.reduce((s,x)=>s+x.draw_pct,0)/done.length).toFixed(1):'–';
+  $('rec').innerHTML=`<div><b>${done.length?(hit/done.length*100).toFixed(1)+'%':'–'}</b>actual draw rate</div><div><b>${avg}%</b>average predicted</div><div><b>${hit}/${done.length}</b>draws landed</div>`;
+  $('hist').innerHTML=done.slice(-30).reverse().map(x=>`<tr><td>${x.date}</td><td>${x.home} v ${x.away}</td><td>${x.score}</td><td class="${x.result==='draw'?'w':'l'}">${x.result==='draw'?'Won':'Lost'}</td></tr>`).join('')||'<tr><td>Results appear after the first day.</td></tr>';
+});
+</script></body></html>
