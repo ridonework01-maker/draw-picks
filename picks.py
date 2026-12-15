@@ -38,8 +38,8 @@ if pending:
 # 2) Today's matches in the free leagues
 tomorrow = (today + dt.timedelta(days=1)).isoformat()
 matches = [m for m in get("/matches", dateFrom=today.isoformat(), dateTo=tomorrow)["matches"]
-           print(f"Matches found today in free leagues: {len(matches)}")
            if m["utcDate"].startswith(today.isoformat()) and m["status"] in ("TIMED", "SCHEDULED")]
+ print(f"Matches found today in free leagues: {len(matches)}")
 
 # 3) League tables -> team stats (one request per competition playing today)
 stats = {}
