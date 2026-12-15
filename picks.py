@@ -38,6 +38,7 @@ if pending:
 # 2) Today's matches in the free leagues
 tomorrow = (today + dt.timedelta(days=1)).isoformat()
 matches = [m for m in get("/matches", dateFrom=today.isoformat(), dateTo=tomorrow)["matches"]
+           print(f"Matches found today in free leagues: {len(matches)}")
            if m["utcDate"].startswith(today.isoformat()) and m["status"] in ("TIMED", "SCHEDULED")]
 
 # 3) League tables -> team stats (one request per competition playing today)
@@ -98,3 +99,18 @@ for p in top:
     history.append({k: p[k] for k in ("id", "date", "league", "home", "away", "draw_pct")} | {"result": None, "score": None})
 json.dump(history, open("history.json", "w"), indent=1)
 print(f"Scanned {len(picks)} games, saved {len(top)} picks.")
+
+# 5) Send to Telegram (picks, or a "no picks" note)
+tg_token = os.environ.get("TELEGRAM_BOT_TOKEN")
+tg_chat = os.environ.get("TELEGRAM_CHAT_ID")
+if tg_token and tg_chat:
+    if top:
+        lines = [f"Draw picks {today.isoformat()}"]
+        for p in top:
+            ko = dt.datetime.fromisoformat(p["kickoff"].replace("Z", "+00:00")) + dt.timedelta(hours=1)
+            lines.append(f"{p['draw_pct']}%  {p['home']} vs {p['away']} ({p['league']}, {ko:%H:%M} WAT)")
+        text = "\n".join(lines)
+    else:
+        text = f"No picks today ({today.isoformat()}). No usable games in the free leagues."
+    requests.post(f"https://api.telegram.org/bot{tg_token}/sendMessage",
+                  json={"chat_id": tg_chat, "text": text}, timeout=30)
