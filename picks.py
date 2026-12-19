@@ -111,6 +111,7 @@ for code in codes:
     for s in tabs:
         typ = str(s.get("type", "")).upper()
         for row in s["table"]:
+            row["draws"] = row.get("draw", row.get("draws", 0))
             t.setdefault(typ, {})[row["team"]["id"]] = row
     # fallbacks: build TOTAL from HOME+AWAY if missing
     if "TOTAL" not in t and "HOME" in t and "AWAY" in t:
@@ -151,6 +152,8 @@ for m in all_today:
             lg_a = avg((t.get("AWAY") or T).values(), "goalsFor") or 1.1
             lam_h = (H["goalsFor"] / H["playedGames"]) * (A["goalsAgainst"] / A["playedGames"]) / lg_h
             lam_a = (A["goalsFor"] / A["playedGames"]) * (H["goalsAgainst"] / H["playedGames"]) / lg_a
+            if not t.get("HOME"):  # free plan gives only the TOTAL table: add a small home advantage
+                lam_h, lam_a = lam_h * 1.15, lam_a * 0.87
             grid = [[pois(i, lam_h) * pois(j, lam_a) for j in range(11)] for i in range(11)]
             pd_ = sum(grid[i][i] for i in range(11))
             ph = sum(grid[i][j] for i in range(11) for j in range(11) if i > j)
