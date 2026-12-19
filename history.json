@@ -1,1 +1,112 @@
-[]
+[
+ {
+  "id": 564791,
+  "date": "2026-12-19",
+  "league": "Primera Division",
+  "home": "Valencia CF",
+  "away": "RCD Espanyol de Barcelona",
+  "draw_pct": 40.3,
+  "xg": 1.6,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 560700,
+  "date": "2026-12-19",
+  "league": "Premier League",
+  "home": "Liverpool FC",
+  "away": "Tottenham Hotspur FC",
+  "draw_pct": 32.1,
+  "xg": 1.8,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 558479,
+  "date": "2026-12-19",
+  "league": "Serie A",
+  "home": "AC Milan",
+  "away": "Como 1907",
+  "draw_pct": 28.7,
+  "xg": 2.3,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 567388,
+  "date": "2026-12-19",
+  "league": "Primeira Liga",
+  "home": "FC Alverca",
+  "away": "Gil Vicente FC",
+  "draw_pct": 28.2,
+  "xg": 2.2,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 567391,
+  "date": "2026-12-19",
+  "league": "Primeira Liga",
+  "home": "FC Arouca",
+  "away": "Casa Pia AC",
+  "draw_pct": 25.8,
+  "xg": 2.0,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 564792,
+  "date": "2026-12-19",
+  "league": "Primera Division",
+  "home": "CA Osasuna",
+  "away": "Villarreal CF",
+  "draw_pct": 22.2,
+  "xg": 2.6,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 558793,
+  "date": "2026-12-19",
+  "league": "Eredivisie",
+  "home": "Fortuna Sittard",
+  "away": "Sparta Rotterdam",
+  "draw_pct": 21.9,
+  "xg": 3.3,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 565898,
+  "date": "2026-12-19",
+  "league": "Bundesliga",
+  "home": "RB Leipzig",
+  "away": "Borussia Dortmund",
+  "draw_pct": 20.2,
+  "xg": 3.2,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 558800,
+  "date": "2026-12-19",
+  "league": "Eredivisie",
+  "home": "SBV Excelsior",
+  "away": "AZ",
+  "draw_pct": 18.3,
+  "xg": 3.1,
+  "result": null,
+  "score": null
+ },
+ {
+  "id": 558481,
+  "date": "2026-12-19",
+  "league": "Serie A",
+  "home": "AS Roma",
+  "away": "Juventus FC",
+  "draw_pct": 18.2,
+  "xg": 3.1,
+  "result": null,
+  "score": null
+ }
+]

@@ -1,205 +1,335 @@
 {
  "date": "2026-12-19",
- "scanned": 0,
- "picks": [],
- "checked": [
+ "scanned": 12,
+ "picks": [
   {
-   "game": "Birmingham City FC vs West Ham United FC",
-   "league": "Championship",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "id": 564791,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T15:15:00Z",
+   "league": "Primera Division",
+   "country": "Spain",
+   "home": "Valencia CF",
+   "away": "RCD Espanyol de Barcelona",
+   "draw_pct": 40.3,
+   "home_pct": 29.1,
+   "away_pct": 35.9,
+   "draw_odds": 2.48,
+   "xg": 1.6,
+   "why": "expected goals 0.7-0.9; teams draw 31%/38% of games (league 26%)"
   },
   {
-   "game": "Watford FC vs Bolton Wanderers FC",
+   "id": 560700,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "league": "Premier League",
+   "country": "England",
+   "home": "Liverpool FC",
+   "away": "Tottenham Hotspur FC",
+   "draw_pct": 32.1,
+   "home_pct": 47.8,
+   "away_pct": 21.3,
+   "draw_odds": 3.12,
+   "xg": 1.8,
+   "why": "expected goals 1.2-0.7; teams draw 33%/33% of games (league 31%)"
+  },
+  {
+   "id": 558479,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "league": "Serie A",
+   "country": "Italy",
+   "home": "AC Milan",
+   "away": "Como 1907",
+   "draw_pct": 28.7,
+   "home_pct": 45.7,
+   "away_pct": 26.3,
+   "draw_odds": 3.48,
+   "xg": 2.3,
+   "why": "expected goals 1.3-0.9; teams draw 27%/13% of games (league 19%)"
+  },
+  {
+   "id": 567388,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T18:00:00Z",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "home": "FC Alverca",
+   "away": "Gil Vicente FC",
+   "draw_pct": 28.2,
+   "home_pct": 44.4,
+   "away_pct": 26.7,
+   "draw_odds": 3.55,
+   "xg": 2.2,
+   "why": "expected goals 1.3-0.9; teams draw 21%/21% of games (league 22%)"
+  },
+  {
+   "id": 567391,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T20:30:00Z",
+   "league": "Primeira Liga",
+   "country": "Portugal",
+   "home": "FC Arouca",
+   "away": "Casa Pia AC",
+   "draw_pct": 25.8,
+   "home_pct": 69.9,
+   "away_pct": 7.4,
+   "draw_odds": 3.88,
+   "xg": 2.0,
+   "why": "expected goals 1.6-0.3; teams draw 29%/29% of games (league 22%)"
+  },
+  {
+   "id": 564792,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "league": "Primera Division",
+   "country": "Spain",
+   "home": "CA Osasuna",
+   "away": "Villarreal CF",
+   "draw_pct": 22.2,
+   "home_pct": 21.1,
+   "away_pct": 54.7,
+   "draw_odds": 4.51,
+   "xg": 2.6,
+   "why": "expected goals 0.9-1.7; teams draw 25%/19% of games (league 26%)"
+  },
+  {
+   "id": 558793,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T17:45:00Z",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "home": "Fortuna Sittard",
+   "away": "Sparta Rotterdam",
+   "draw_pct": 21.9,
+   "home_pct": 63.1,
+   "away_pct": 17.4,
+   "draw_odds": 4.57,
+   "xg": 3.3,
+   "why": "expected goals 2.2-1.1; teams draw 38%/27% of games (league 26%)"
+  },
+  {
+   "id": 565898,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T17:30:00Z",
+   "league": "Bundesliga",
+   "country": "Germany",
+   "home": "RB Leipzig",
+   "away": "Borussia Dortmund",
+   "draw_pct": 20.2,
+   "home_pct": 37.9,
+   "away_pct": 38.6,
+   "draw_odds": 4.94,
+   "xg": 3.2,
+   "why": "expected goals 1.6-1.6; teams draw 8%/23% of games (league 21%)"
+  },
+  {
+   "id": 558800,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T15:30:00Z",
+   "league": "Eredivisie",
+   "country": "Netherlands",
+   "home": "SBV Excelsior",
+   "away": "AZ",
+   "draw_pct": 18.3,
+   "home_pct": 24.1,
+   "away_pct": 53.4,
+   "draw_odds": 5.48,
+   "xg": 3.1,
+   "why": "expected goals 1.2-1.9; teams draw 13%/19% of games (league 26%)"
+  },
+  {
+   "id": 558481,
+   "date": "2026-12-19",
+   "kickoff": "2026-12-19T19:45:00Z",
+   "league": "Serie A",
+   "country": "Italy",
+   "home": "AS Roma",
+   "away": "Juventus FC",
+   "draw_pct": 18.2,
+   "home_pct": 70.2,
+   "away_pct": 12.1,
+   "draw_odds": 5.49,
+   "xg": 3.1,
+   "why": "expected goals 2.3-0.8; teams draw 20%/20% of games (league 19%)"
+  }
+ ],
+ "checked": [
+  {
+   "game": "Bristol City FC vs Cardiff City FC",
    "league": "Championship",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "why": "already FINISHED when the script ran"
   },
   {
    "game": "Brentford FC vs Newcastle United FC",
    "league": "Premier League",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "why": "already FINISHED when the script ran"
   },
   {
    "game": "Millwall FC vs Charlton Athletic FC",
    "league": "Championship",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "why": "already FINISHED when the script ran"
   },
   {
    "game": "Swansea City AFC vs Preston North End FC",
    "league": "Championship",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "why": "already FINISHED when the script ran"
   },
   {
-   "game": "Bristol City FC vs Cardiff City FC",
+   "game": "Birmingham City FC vs West Ham United FC",
    "league": "Championship",
-   "status": "FINISHED",
-   "why": "skipped: already FINISHED"
+   "why": "already FINISHED when the script ran"
+  },
+  {
+   "game": "Watford FC vs Bolton Wanderers FC",
+   "league": "Championship",
+   "why": "already FINISHED when the script ran"
   },
   {
    "game": "Sevilla FC vs Real Racing Club de Santander",
    "league": "Primera Division",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
+   "why": "already FINISHED when the script ran"
   },
   {
    "game": "US Sassuolo Calcio vs Parma Calcio 1913",
    "league": "Serie A",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
-  },
-  {
-   "game": "FC Augsburg vs SC Paderborn 07",
-   "league": "Bundesliga",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
-  },
-  {
-   "game": "SV 07 Elversberg vs Hamburger SV",
-   "league": "Bundesliga",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
-  },
-  {
-   "game": "1. FSV Mainz 05 vs 1. FC K\u00f6ln",
-   "league": "Bundesliga",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
+   "why": "already IN_PLAY when the script ran"
   },
   {
    "game": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
    "league": "Bundesliga",
-   "status": "IN_PLAY",
-   "why": "skipped: already IN_PLAY"
+   "why": "already IN_PLAY when the script ran"
   },
   {
-   "game": "Manchester City FC vs Hull City AFC",
-   "league": "Premier League",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "game": "1. FSV Mainz 05 vs 1. FC K\u00f6ln",
+   "league": "Bundesliga",
+   "why": "already IN_PLAY when the script ran"
   },
   {
-   "game": "Burnley FC vs Stoke City FC",
-   "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
+   "game": "FC Augsburg vs SC Paderborn 07",
+   "league": "Bundesliga",
+   "why": "already IN_PLAY when the script ran"
   },
   {
-   "game": "Middlesbrough FC vs Portsmouth FC",
-   "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "Wrexham AFC vs Queens Park Rangers FC",
-   "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "Leeds United FC vs Fulham FC",
-   "league": "Premier League",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "Norwich City FC vs Wolverhampton Wanderers FC",
-   "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
+   "game": "SV 07 Elversberg vs Hamburger SV",
+   "league": "Bundesliga",
+   "why": "already IN_PLAY when the script ran"
   },
   {
    "game": "Southampton FC vs Blackburn Rovers FC",
    "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
+   "why": "already IN_PLAY when the script ran"
   },
   {
    "game": "AFC Bournemouth vs Coventry City FC",
    "league": "Premier League",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "already IN_PLAY when the script ran"
   },
   {
    "game": "Derby County FC vs Lincoln City FC",
    "league": "Championship",
-   "status": "SCHEDULED",
-   "why": "skipped: team not found in league table"
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Wrexham AFC vs Queens Park Rangers FC",
+   "league": "Championship",
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Leeds United FC vs Fulham FC",
+   "league": "Premier League",
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Norwich City FC vs Wolverhampton Wanderers FC",
+   "league": "Championship",
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Manchester City FC vs Hull City AFC",
+   "league": "Premier League",
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Burnley FC vs Stoke City FC",
+   "league": "Championship",
+   "why": "already IN_PLAY when the script ran"
+  },
+  {
+   "game": "Middlesbrough FC vs Portsmouth FC",
+   "league": "Championship",
+   "why": "already IN_PLAY when the script ran"
   },
   {
    "game": "Valencia CF vs RCD Espanyol de Barcelona",
    "league": "Primera Division",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 40.3
   },
   {
    "game": "SBV Excelsior vs AZ",
    "league": "Eredivisie",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 18.3
   },
   {
    "game": "AC Milan vs Como 1907",
    "league": "Serie A",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "RB Leipzig vs Borussia Dortmund",
-   "league": "Bundesliga",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "Liverpool FC vs Tottenham Hotspur FC",
-   "league": "Premier League",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 28.7
   },
   {
    "game": "CA Osasuna vs Villarreal CF",
    "league": "Primera Division",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 22.2
+  },
+  {
+   "game": "RB Leipzig vs Borussia Dortmund",
+   "league": "Bundesliga",
+   "why": "analysed",
+   "draw_pct": 20.2
+  },
+  {
+   "game": "Liverpool FC vs Tottenham Hotspur FC",
+   "league": "Premier League",
+   "why": "analysed",
+   "draw_pct": 32.1
   },
   {
    "game": "Fortuna Sittard vs Sparta Rotterdam",
    "league": "Eredivisie",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 21.9
   },
   {
    "game": "FC Alverca vs Gil Vicente FC",
    "league": "Primeira Liga",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 28.2
   },
   {
    "game": "AS Roma vs Juventus FC",
    "league": "Serie A",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
-  },
-  {
-   "game": "FC Barcelona vs Real Sociedad de F\u00fatbol",
-   "league": "Primera Division",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 18.2
   },
   {
    "game": "FC Utrecht vs SC Heerenveen",
    "league": "Eredivisie",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 14.1
+  },
+  {
+   "game": "FC Barcelona vs Real Sociedad de F\u00fatbol",
+   "league": "Primera Division",
+   "why": "analysed",
+   "draw_pct": 1.3
   },
   {
    "game": "FC Arouca vs Casa Pia AC",
    "league": "Primeira Liga",
-   "status": "TIMED",
-   "why": "skipped: team not found in league table"
+   "why": "analysed",
+   "draw_pct": 25.8
   }
  ]
 }
