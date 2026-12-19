@@ -1,5 +1,205 @@
 {
  "date": "2026-12-19",
  "scanned": 0,
- "picks": []
+ "picks": [],
+ "checked": [
+  {
+   "game": "Birmingham City FC vs West Ham United FC",
+   "league": "Championship",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Watford FC vs Bolton Wanderers FC",
+   "league": "Championship",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Brentford FC vs Newcastle United FC",
+   "league": "Premier League",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Millwall FC vs Charlton Athletic FC",
+   "league": "Championship",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Swansea City AFC vs Preston North End FC",
+   "league": "Championship",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Bristol City FC vs Cardiff City FC",
+   "league": "Championship",
+   "status": "FINISHED",
+   "why": "skipped: already FINISHED"
+  },
+  {
+   "game": "Sevilla FC vs Real Racing Club de Santander",
+   "league": "Primera Division",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "US Sassuolo Calcio vs Parma Calcio 1913",
+   "league": "Serie A",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "FC Augsburg vs SC Paderborn 07",
+   "league": "Bundesliga",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "SV 07 Elversberg vs Hamburger SV",
+   "league": "Bundesliga",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "1. FSV Mainz 05 vs 1. FC K\u00f6ln",
+   "league": "Bundesliga",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "Bayer 04 Leverkusen vs Eintracht Frankfurt",
+   "league": "Bundesliga",
+   "status": "IN_PLAY",
+   "why": "skipped: already IN_PLAY"
+  },
+  {
+   "game": "Manchester City FC vs Hull City AFC",
+   "league": "Premier League",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Burnley FC vs Stoke City FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Middlesbrough FC vs Portsmouth FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Wrexham AFC vs Queens Park Rangers FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Leeds United FC vs Fulham FC",
+   "league": "Premier League",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Norwich City FC vs Wolverhampton Wanderers FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Southampton FC vs Blackburn Rovers FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "AFC Bournemouth vs Coventry City FC",
+   "league": "Premier League",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Derby County FC vs Lincoln City FC",
+   "league": "Championship",
+   "status": "SCHEDULED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Valencia CF vs RCD Espanyol de Barcelona",
+   "league": "Primera Division",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "SBV Excelsior vs AZ",
+   "league": "Eredivisie",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "AC Milan vs Como 1907",
+   "league": "Serie A",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "RB Leipzig vs Borussia Dortmund",
+   "league": "Bundesliga",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Liverpool FC vs Tottenham Hotspur FC",
+   "league": "Premier League",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "CA Osasuna vs Villarreal CF",
+   "league": "Primera Division",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "Fortuna Sittard vs Sparta Rotterdam",
+   "league": "Eredivisie",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "FC Alverca vs Gil Vicente FC",
+   "league": "Primeira Liga",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "AS Roma vs Juventus FC",
+   "league": "Serie A",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "FC Barcelona vs Real Sociedad de F\u00fatbol",
+   "league": "Primera Division",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "FC Utrecht vs SC Heerenveen",
+   "league": "Eredivisie",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  },
+  {
+   "game": "FC Arouca vs Casa Pia AC",
+   "league": "Primeira Liga",
+   "status": "TIMED",
+   "why": "skipped: team not found in league table"
+  }
+ ]
 }
